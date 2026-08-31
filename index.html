@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="neon">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Interactive Fixed Navigation Menu with dynamic scroll visual effects, smooth magnetic hover states, and live theme customization.">
+  <title>Dynamic Nav Menu | Interactive Scroll & Hover Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Ambient Glow Elements -->
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+
+  <!-- FIXED NAVIGATION BAR HEADER -->
+  <header class="navbar-header" id="navbar">
+    <div class="nav-container">
+      
+      <!-- Brand Logo -->
+      <a href="#home" class="brand-logo" id="brand-logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 24 24">
+            <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+            <polyline points="2 17 12 22 22 17"></polyline>
+            <polyline points="2 12 12 17 22 12"></polyline>
+          </svg>
+        </div>
+        <div class="brand-text">Omni<span>Nav</span></div>
+      </a>
+
+      <!-- Desktop / Responsive Navigation Menu -->
+      <div class="nav-menu-wrapper" id="nav-wrapper">
+        <ul class="nav-links" id="nav-links">
+          <!-- Animated Sliding Background Pill Indicator -->
+          <div class="nav-indicator" id="nav-indicator"></div>
+
+          <li class="nav-item">
+            <a href="#home" class="nav-link active" data-section="home">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+              </svg>
+              Home
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#features" class="nav-link" data-section="features">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+              Features
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#showcase" class="nav-link" data-section="showcase">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M12 8v8M8 12h8"></path>
+              </svg>
+              Themes
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#pricing" class="nav-link" data-section="pricing">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect>
+                <line x1="1" y1="10" x2="23" y2="10"></line>
+              </svg>
+              Pricing
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#contact" class="nav-link" data-section="contact">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              </svg>
+              Contact
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Actions & Theme Quick Select -->
+      <div class="nav-actions">
+        <div class="theme-pill-selector" title="Switch Theme Color Palette">
+          <div class="theme-dot dot-neon active" data-theme-id="neon" title="Cyber Neon"></div>
+          <div class="theme-dot dot-aurora" data-theme-id="aurora" title="Aurora Teal"></div>
+          <div class="theme-dot dot-sunset" data-theme-id="sunset" title="Sunset Crimson"></div>
+          <div class="theme-dot dot-purple" data-theme-id="purple" title="Purple Haze"></div>
+        </div>
+        <a href="#showcase" class="cta-btn">
+          <span>Explore Effects</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+        <button class="hamburger-btn" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+          <span class="hamburger-line line-1"></span>
+          <span class="hamburger-line line-2"></span>
+          <span class="hamburger-line line-3"></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Live Floating Status Indicator -->
+  <div class="status-badge-floating" id="status-badge">
+    <div class="status-dot"></div>
+    <span id="status-text">Navbar Mode: Floating (Top)</span>
+  </div>
+
+  <main>
+    <!-- HERO SECTION (#home) -->
+    <section id="home" class="hero-section">
+      <div class="pill-tag">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+        Next-Gen UI Component
+      </div>
+      <h1 class="hero-title">
+        Interactive Fixed Navigation Menu with <span class="gradient-text">Dynamic Scroll & Hover Effects</span>
+      </h1>
+      <p class="hero-desc">
+        Scroll down to observe the header background transform into a glassmorphism blur, shrink in height, shift color accents, and dynamically highlight visible sections!
+      </p>
+      <div class="hero-actions">
+        <a href="#features" class="cta-btn">
+          See How It Works
+        </a>
+        <a href="#showcase" class="secondary-btn">
+          Try Palette Switcher
+        </a>
+      </div>
+    </section>
+
+    <!-- FEATURES SECTION (#features) -->
+    <section id="features">
+      <div class="section-header">
+        <h2 class="section-title">Built for Delightful Interactivity</h2>
+        <p class="section-subtitle">Combining HTML semantics, CSS custom properties, and optimized JavaScript events.</p>
+      </div>
+      <div class="cards-grid">
+        <div class="card">
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <h3 class="card-title">Fixed & Scrolled Dynamics</h3>
+          <p class="card-text">Remains fixed at top of the viewport across all sections, automatically adapting height, backdrop blur, border highlight, and box shadow when scrolled.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+          </div>
+          <h3 class="card-title">Magnetic Hover Pill</h3>
+          <p class="card-text">Hovering over any item calculates exact target bounding box coordinates to smoothly glide an animated pill background underneath your cursor.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <h3 class="card-title">ScrollSpy Syncing</h3>
+          <p class="card-text">IntersectionObserver continuously monitors which page section is currently visible, updating menu link active states in real time without lag.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- THEMES / SHOWCASE SECTION (#showcase) -->
+    <section id="showcase">
+      <div class="showcase-panel">
+        <div class="section-header" style="margin-bottom: 2rem;">
+          <h2 class="section-title">Dynamic Theme Palette Switcher</h2>
+          <p class="section-subtitle">Click a theme color below to watch the navbar background, hover glows, and pill indicators change style live.</p>
+        </div>
+        <div class="theme-options-grid">
+          <button class="theme-card-btn active" data-theme-select="neon">
+            <div class="theme-preview-bar" style="background: linear-gradient(90deg, #38bdf8, #818cf8);"></div>
+            <strong style="display: block; font-size: 1.1rem;">Cyber Neon</strong>
+            <span style="font-size: 0.85rem; color: var(--text-muted);">Sky blue glow with indigo accents</span>
+          </button>
+          <button class="theme-card-btn" data-theme-select="aurora">
+            <div class="theme-preview-bar" style="background: linear-gradient(90deg, #2dd4bf, #34d399);"></div>
+            <strong style="display: block; font-size: 1.1rem;">Aurora Teal</strong>
+            <span style="font-size: 0.85rem; color: var(--text-muted);">Teal luminescence & mint borders</span>
+          </button>
+          <button class="theme-card-btn" data-theme-select="sunset">
+            <div class="theme-preview-bar" style="background: linear-gradient(90deg, #f43f5e, #fb923c);"></div>
+            <strong style="display: block; font-size: 1.1rem;">Sunset Crimson</strong>
+            <span style="font-size: 0.85rem; color: var(--text-muted);">Vibrant rose & warm orange flare</span>
+          </button>
+          <button class="theme-card-btn" data-theme-select="purple">
+            <div class="theme-preview-bar" style="background: linear-gradient(90deg, #a855f7, #ec4899);"></div>
+            <strong style="display: block; font-size: 1.1rem;">Purple Haze</strong>
+            <span style="font-size: 0.85rem; color: var(--text-muted);">Deep purple & magenta highlights</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING SECTION (#pricing) -->
+    <section id="pricing">
+      <div class="section-header">
+        <h2 class="section-title">Flexible Integrations</h2>
+        <p class="section-subtitle">Clean modular CSS & JS designed to drop seamlessly into any project.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="card">
+          <div class="pill-tag" style="margin-bottom: 0.5rem;">Starter</div>
+          <h3 class="card-title">Basic Menu</h3>
+          <div class="price-tag">$0 <span>/ forever</span></div>
+          <p class="card-text">Standard sticky position navbar with crisp hover styling.</p>
+          <ul class="feature-list">
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Fixed header position</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Color hover transitions</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Semantic HTML markup</li>
+          </ul>
+          <a href="#contact" class="secondary-btn" style="width: 100%; text-align: center; justify-content: center;">Get Started</a>
+        </div>
+        <div class="card" style="border-color: var(--accent-color); box-shadow: 0 10px 30px var(--accent-glow);">
+          <div class="pill-tag">Recommended</div>
+          <h3 class="card-title">Omni Pro Nav</h3>
+          <div class="price-tag">$29 <span>/ license</span></div>
+          <p class="card-text">Full interactive suite with magnetic pill, scrollspy, and glassmorphism.</p>
+          <ul class="feature-list">
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> All Basic Features</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Glassmorphic backdrop blur on scroll</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Magnetic pill cursor tracking</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Responsive animated mobile drawer</li>
+          </ul>
+          <a href="#contact" class="cta-btn" style="width: 100%;">Upgrade Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION (#contact) -->
+    <section id="contact">
+      <div class="contact-container">
+        <div class="section-header" style="margin-bottom: 2rem;">
+          <h2 class="section-title">Get in Touch</h2>
+          <p class="section-subtitle">Have questions about integrating this interactive menu?</p>
+        </div>
+        <form id="contact-form" onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" class="form-input" placeholder="Alex Morgan" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" class="form-input" placeholder="alex@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" class="form-input" rows="4" placeholder="How can we help you?" required></textarea>
+          </div>
+          <button type="submit" class="cta-btn" style="width: 100%; margin-top: 1rem;">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 OmniNav Interactive UI. Designed with HTML5, CSS3 & JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
